@@ -1,0 +1,6 @@
+model,label,mean_mae
+hist_gradient_boosting_annual_direct,Histogram boosting,25.11646937392465
+extra_trees_annual_direct,Extra trees,26.580968900287974
+random_forest_annual_direct,Random forest,26.690320168110922
+gradient_boosting_annual_direct,Gradient boosting,27.712901497756405
+decision_tree_annual_direct,Decision tree,29.55372767375819
