@@ -1,0 +1,18 @@
+{
+  "forecast": {
+    "source": "Original saved annual-direct histogram-boosting fold 2 predictions",
+    "source_sha256": "5436366ba766b28d42b9b04db1ca8c6c4dab3bec91a27854b4b57539d0180222",
+    "forecast_origin": "2019-01-01",
+    "hours": 1439,
+    "hourly_mae": 23.286841179282487,
+    "display": "Daily means across all 1,439 hours; final day contains 23 hours",
+    "status": "Model-selection validation, not an untouched test"
+  },
+  "allocation": {
+    "source": "financial-markets-analytics/results/original_notebook_summary.csv",
+    "source_sha256": "b18e85c33d46ac8d5bbbc8a1af9f5e5af079ae7f5a39c4aa7f29da8bce0bde4b",
+    "period": "2013-02 to 2026-05",
+    "return": "Arithmetic annualization",
+    "costs": "Excluded"
+  }
+}
