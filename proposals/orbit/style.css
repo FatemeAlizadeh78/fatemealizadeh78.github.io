@@ -30,3 +30,20 @@ body.orbit > header,body.orbit > main,body.orbit > footer{position:relative;z-in
 .result-figure a{display:block}
 .result-figure figcaption{font-size:.85rem;line-height:1.65;padding:18px 26px}
 @media(max-width:700px){.project-spotlights .project{padding:22px}.project-details{grid-template-columns:1fr;gap:0;margin:20px 0}.project-spotlights .project-summary{font-size:1rem}.project-details p{font-size:.95rem}.figure-heading{padding:20px 16px 0}.figure-heading h4{font-size:1.1rem}.figure-heading p{font-size:.8rem!important}.result-figure figcaption{padding:16px;font-size:.8rem}.project-spotlights .result-figure{margin-left:-8px;margin-right:-8px}}
+
+/* A concise overview, with the full research methods available on demand. */
+.research-disclosure{margin:26px 0;border:1px solid var(--line);border-radius:20px;background:#151c30}
+.research-disclosure summary{display:flex;align-items:center;gap:18px;padding:20px 24px;cursor:pointer;list-style:none}
+.research-disclosure summary::-webkit-details-marker{display:none}
+.disclosure-title{font-size:1rem;font-weight:600;color:var(--ink)}
+.disclosure-hint{margin-left:auto;font-size:.875rem;color:var(--muted)}
+.disclosure-symbol{font-size:1.35rem;line-height:1;color:var(--accent);width:1em;text-align:center}
+.research-disclosure[open] .disclosure-symbol{font-size:0}
+.research-disclosure[open] .disclosure-symbol::after{content:'−';font-size:1.35rem}
+.research-disclosure summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:20px}
+.disclosure-content{padding:0 24px 4px}
+.disclosure-content .project-details{margin:0;padding-top:24px;border-top:1px solid var(--line)}
+@media(hover:hover) and (pointer:fine){.research-disclosure summary:hover{background:#1b243a;border-radius:20px}.research-disclosure[open] summary:hover{border-radius:20px 20px 0 0}}
+@media(max-width:700px){.research-disclosure summary{padding:18px;gap:12px;flex-wrap:wrap}.disclosure-title{flex:1}.disclosure-hint{order:3;flex-basis:100%;margin-left:0}.disclosure-content{padding:0 18px 4px}.disclosure-content .project-details{gap:0}}
+.research-disclosure summary{-webkit-tap-highlight-color:transparent}
+@media(hover:none){.disclosure-hint{font-size:0}.disclosure-hint::after{content:'Tap to explore';font-size:.875rem}}
