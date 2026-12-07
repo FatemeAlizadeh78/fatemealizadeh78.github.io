@@ -5,7 +5,7 @@
     "portfolio_path": "../proposals/orbit/#reddit-study",
     "category": "Social Media Analytics",
     "title": "Sentiment and community analysis of AI discussions on Reddit",
-    "intro": "A 2025 course study of DeepSeek, OpenAI and ChatGPT discussions, combining lexicon sentiment analysis, weighted participation networks and community detection.",
+    "intro": "An analysis of Reddit conversations about DeepSeek, OpenAI and ChatGPT: collect and clean posts and comments, score sentiment, connect participants, and identify discussion communities.",
     "repository": "AI-Wars-on-Reddit",
     "question": "How do sentiment, engagement and participation networks differ across Reddit discussions of DeepSeek, OpenAI and ChatGPT?",
     "methods": [
@@ -47,7 +47,7 @@
         "182"
       ]
     ],
-    "result_note": "These are saved notebook outputs, not a fresh data collection or rerun. Network sizes are after filtering; the community counts correspond to the particular keyword-specific Louvain runs. The post count is reported in the project documentation and was not independently recounted during portfolio preparation.",
+    "result_note": "Community profiles and word clouds highlighted recurring technical-AI and financial-market themes, as described in the project presentation. The recorded keyword networks split into 2 DeepSeek, 4 OpenAI and 3 ChatGPT communities. These are saved notebook outputs, not a fresh data collection or rerun. Network sizes are after filtering; partitions depend on the selected data, graph rules and Louvain run. The 5,718 post count is reported in the project documentation and was not independently recounted during portfolio preparation.",
     "limits": [
       "Keyword search, Reddit API coverage and filtering define a sampled corpus; this is not a representative survey of public opinion.",
       "Louvain partitions depend on graph construction and the selected run. The community counts are not ground-truth topic labels.",
