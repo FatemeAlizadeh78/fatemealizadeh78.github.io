@@ -23,7 +23,7 @@ def check():
     pages={}
     for path in [ROOT/'index.html',*sorted((ROOT/'research').glob('*.html')),*sorted((ROOT/'proposals').rglob('*.html'))]:
         parser=Page();parser.feed(path.read_text());assert parser.title,path;pages[path.resolve()]=parser
-    assert len(pages)==8,'Expected original site, case studies, comparison page and three proposals'
+    assert len(pages)==9,'Expected original site, case studies, comparison page and three proposals'
     for path,parser in pages.items():
         for link in parser.links:
             u=urlsplit(link)
@@ -33,10 +33,11 @@ def check():
             assert target.exists(),f'{path.name}: missing {link}'
             if u.fragment and target in pages:assert u.fragment in pages[target].ids,f'Missing anchor {link}'
     data=json.loads((ROOT/'data/projects.json').read_text());assert len(data)==3
+    data+=json.loads((ROOT/'data/orbit-projects.json').read_text());assert len(data)==4
     for item in data:assert len(item['columns'])==len(item['rows'][0])
     alltext='\n'.join(p.read_text() for p in pages)
     assert 'sources/cv/' not in alltext and 'sources/project-review/' not in alltext
     assert '+49 176' not in alltext
-    print('PASS: eight pages, local links, anchors, assets, tables, and publishing boundaries')
+    print('PASS: nine pages, local links, anchors, assets, tables, and publishing boundaries')
 
 if __name__=='__main__':check()

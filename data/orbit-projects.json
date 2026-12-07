@@ -1,0 +1,60 @@
+[
+  {
+    "slug": "reddit-analysis",
+    "year": 2025,
+    "portfolio_path": "../proposals/orbit/#reddit-study",
+    "category": "Social Media Analytics",
+    "title": "Sentiment and community analysis of AI discussions on Reddit",
+    "intro": "A 2025 course study of DeepSeek, OpenAI and ChatGPT discussions, combining lexicon sentiment analysis, weighted participation networks and community detection.",
+    "repository": "AI-Wars-on-Reddit",
+    "question": "How do sentiment, engagement and participation networks differ across Reddit discussions of DeepSeek, OpenAI and ChatGPT?",
+    "methods": [
+      "Used PRAW to collect posts and comments, removed duplicate post IDs, and compared the three search-keyword subsets. The README and presentation report 5,718 posts.",
+      "Examined sentiment with VADER, TextBlob and AFINN; compared distributions and engagement measures such as comment counts and upvotes.",
+      "Constructed a weighted author graph from co-commenting on the same posts. Retained edges with at least two shared-post interactions and removed isolated nodes.",
+      "Constructed weighted subreddit graphs from overlapping commenters; retained edges representing at least three shared authors and removed isolated nodes.",
+      "Applied Louvain partitions to the combined and keyword-specific networks. Inspected betweenness and closeness centrality and community-level engagement."
+    ],
+    "columns": [
+      "Recorded graph / partition",
+      "Nodes or communities",
+      "Edges"
+    ],
+    "rows": [
+      [
+        "Combined author graph",
+        "21,614 nodes",
+        "313,769"
+      ],
+      [
+        "Combined subreddit graph",
+        "36 nodes",
+        "537"
+      ],
+      [
+        "DeepSeek subreddit partition",
+        "2 communities",
+        "352"
+      ],
+      [
+        "OpenAI subreddit partition",
+        "4 communities",
+        "351"
+      ],
+      [
+        "ChatGPT subreddit partition",
+        "3 communities",
+        "182"
+      ]
+    ],
+    "result_note": "These are saved notebook outputs, not a fresh data collection or rerun. Network sizes are after filtering; the community counts correspond to the particular keyword-specific Louvain runs. The post count is reported in the project documentation and was not independently recounted during portfolio preparation.",
+    "limits": [
+      "Keyword search, Reddit API coverage and filtering define a sampled corpus; this is not a representative survey of public opinion.",
+      "Louvain partitions depend on graph construction and the selected run. The community counts are not ground-truth topic labels.",
+      "Sentiment results are exploratory; no annotated evaluation set or classifier-accuracy claim is supplied. The notebook contains a separate transformer experiment, but it does not support a validated sentiment model claim.",
+      "The analysis does not establish that online discussion caused financial-market changes."
+    ],
+    "reproduce": "Inspect Reddit.ipynb, the README and the supplied post/comment data in the linked repository. The network counts come from notebook cell 101 and the keyword community counts from cell 134; sentiment implementations appear in cells 42 and 57. Re-execution requires the notebook dependencies and the relevant local input files. Cells are indexed from zero.",
+    "source_note": "Public AI-Wars-on-Reddit repository; notebook revision dd1a191c89b5cb3df24bbad210c1d734f452dd29. The implementation and saved outputs were reviewed on 2026-12-07."
+  }
+]

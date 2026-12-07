@@ -33,4 +33,4 @@ The existing homepage is preserved. Compare three independent directions at [`/p
 - **Studio** — warm editorial notebook, pastel project panels and curved imagery.
 - **Atlas** — blue academic portfolio, arched portrait and category filters.
 
-All three use the account owner's GitHub portrait and share the original research case studies. The extraction walkthrough is conceptual. Motion can be paused, follows the reduced-motion preference, and stops when the page is hidden. Proposal pages are marked noindex while a final design is being selected.
+All three use the account owner's GitHub portrait and share the original research case studies. Orbit additionally features the 2025 Reddit sentiment and community analysis project, with its own case study; its project order is scientific extraction, financial allocation, forecasting, then Reddit analysis. The extraction walkthrough is conceptual. Motion can be paused, follows the reduced-motion preference, and stops when the page is hidden. Proposal pages are marked noindex while a final design is being selected.
