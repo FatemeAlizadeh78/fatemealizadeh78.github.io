@@ -15,6 +15,15 @@ for (const disclosure of document.querySelectorAll('[data-research-disclosure]')
   disclosure.addEventListener('focusout', event => {
     if (!pinned && !disclosure.contains(event.relatedTarget)) disclosure.open = false;
   });
+  const revealLinkedProject = () => {
+    const target = document.getElementById(location.hash.slice(1));
+    if (!target || target === disclosure || !disclosure.contains(target)) return;
+    pinned = true;
+    disclosure.open = true;
+    requestAnimationFrame(() => target.scrollIntoView({ block: 'start' }));
+  };
+  addEventListener('hashchange', revealLinkedProject);
+  revealLinkedProject();
   summary.addEventListener('click', event => {
     event.preventDefault();
     pinned = !pinned;

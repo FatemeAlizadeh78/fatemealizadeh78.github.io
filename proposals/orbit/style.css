@@ -56,3 +56,12 @@ body.orbit > header,body.orbit > main,body.orbit > footer{position:relative;z-in
 .project-spotlights .research-finding p{font-size:1.05rem;line-height:1.75;color:var(--ink);margin:0}
 .disclosure-content>.method-note{margin-top:0;margin-bottom:20px}
 @media(max-width:700px){.project-spotlights .project-approach{font-size:.95rem}.research-finding{padding-left:16px;margin:24px 0}.project-spotlights .research-finding p{font-size:1rem}}
+
+#research [id]{scroll-margin-top:30px}
+.earlier-projects{margin-top:32px}
+.earlier-project-list>section{padding:24px 0;border-top:1px solid var(--line)}
+.earlier-project-list>section:first-child{padding-top:22px}
+.earlier-project-list h3{font-size:1.2rem;line-height:1.4;margin:0 0 8px;color:var(--ink)}
+.earlier-project-list p{font-size:1rem;line-height:1.8;max-width:900px;margin:12px 0;color:var(--muted)}
+.earlier-project-list .earlier-meta,.earlier-project-list .earlier-note{font-size:.875rem}
+.earlier-project-list .plain-link{font-size:.875rem;text-decoration:underline;text-underline-offset:4px}
